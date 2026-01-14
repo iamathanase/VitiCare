@@ -1,0 +1,150 @@
+/* ============================================
+   GLOSSARY PAGE STYLES
+   ============================================ */
+
+.page-hero-gradient {
+    position: absolute;
+    inset: 0;
+    background: var(--gradient-warm);
+    opacity: 0.9;
+}
+
+.glossary-section {
+    background: var(--background);
+}
+
+/* Search */
+.glossary-search {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    max-width: 500px;
+    margin: 0 auto var(--space-6);
+    padding: var(--space-4);
+    background: var(--card);
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-soft);
+}
+
+.glossary-search svg {
+    color: var(--muted-foreground);
+    flex-shrink: 0;
+}
+
+.glossary-search input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    font-size: var(--text-base);
+    color: var(--foreground);
+    outline: none;
+}
+
+.glossary-search input::placeholder {
+    color: var(--muted-foreground);
+}
+
+/* Alphabet Navigation */
+.glossary-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-2);
+    margin-bottom: var(--space-8);
+    padding: var(--space-4);
+    background: var(--card);
+    border-radius: var(--radius-2xl);
+}
+
+.alpha-btn {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--muted-foreground);
+    background: transparent;
+    border-radius: var(--radius-full);
+    transition: all var(--transition-fast);
+}
+
+.alpha-btn:hover {
+    background: var(--muted);
+    color: var(--foreground);
+}
+
+.alpha-btn.active {
+    background: var(--primary);
+    color: var(--primary-foreground);
+}
+
+.alpha-btn.disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+/* Glossary List */
+.glossary-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.glossary-item {
+    background: var(--card);
+    border-radius: var(--radius-xl);
+    padding: var(--space-5);
+    box-shadow: var(--shadow-soft);
+    transition: all var(--transition-base);
+}
+
+.glossary-item:hover {
+    box-shadow: var(--shadow-medium);
+    transform: translateX(4px);
+}
+
+.glossary-item.hidden {
+    display: none;
+}
+
+.glossary-item h3 {
+    font-family: var(--font-serif);
+    font-size: var(--text-lg);
+    font-weight: 500;
+    color: var(--primary);
+    margin-bottom: var(--space-2);
+}
+
+.glossary-item p {
+    font-size: var(--text-sm);
+    color: var(--muted-foreground);
+    line-height: var(--leading-relaxed);
+}
+
+.glossary-note {
+    text-align: center;
+    font-size: var(--text-sm);
+    color: var(--muted-foreground);
+    margin-top: var(--space-8);
+    font-style: italic;
+}
+
+/* No Results */
+.no-results {
+    text-align: center;
+    padding: var(--space-12);
+    color: var(--muted-foreground);
+}
+
+.no-results svg {
+    margin-bottom: var(--space-4);
+    opacity: 0.5;
+}
+
+.no-results p {
+    font-size: var(--text-base);
+}

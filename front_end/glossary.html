@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Glossary of vitiligo and dermatology terms. Understand medical terminology related to skin conditions.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages/glossary.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <title>Glossary - VitiCare</title>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <img src="assets/images/vitiligo.png" alt="VitiCare Logo" class="loader-logo-img"><div class="loader-text">VitiCare</div>
+            <div class="loader-bar"><span></span></div>
+        </div>
+    </div>
+
+    <header id="navbar" class="navbar">
+        <div class="container">
+            <nav class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/vitiligo.png" alt="VitiCare" class="logo-img"><span class="logo-text">VitiCare</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about-vitiligo.html" class="nav-link">What is Vitiligo</a></li>
+                    <li><a href="types-causes.html" class="nav-link">Types & Causes</a></li>
+                    <li><a href="myths-facts.html" class="nav-link">Myths vs Facts</a></li>
+                    <li><a href="stories.html" class="nav-link">Stories</a></li>
+                    <li><a href="resources.html" class="nav-link">Resources</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                        <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    </button>
+                    <a href="resources.html" class="btn btn-hero btn-sm">Get Support</a>
+                    <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle mobile menu"><span></span><span></span><span></span></button>
+                </div>
+            </nav>
+        </div>
+        <div class="mobile-menu" id="mobile-menu">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-vitiligo.html">What is Vitiligo</a></li>
+                <li><a href="types-causes.html">Types & Causes</a></li>
+                <li><a href="myths-facts.html">Myths vs Facts</a></li>
+                <li><a href="stories.html">Stories</a></li>
+                <li><a href="resources.html">Resources</a></li>
+            </ul>
+            <a href="resources.html" class="btn btn-hero btn-full">Get Support</a>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero page-hero-short">
+            <div class="page-hero-bg">
+                <div class="page-hero-gradient"></div>
+            </div>
+            <div class="container page-hero-content">
+                <h1 class="page-hero-title animate-fade-up">Medical Glossary</h1>
+                <p class="page-hero-subtitle animate-fade-up-delay">Understanding vitiligo terminology</p>
+            </div>
+        </section>
+
+        <section class="section glossary-section">
+            <div class="container">
+                <!-- Search -->
+                <div class="glossary-search reveal">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <input type="text" id="glossary-search" placeholder="Search terms..." aria-label="Search glossary">
+                </div>
+
+                <!-- Alphabet Navigation -->
+                <div class="glossary-nav reveal" id="glossary-nav">
+                    <button class="alpha-btn active" data-letter="all">All</button>
+                    <button class="alpha-btn" data-letter="A">A</button>
+                    <button class="alpha-btn" data-letter="B">B</button>
+                    <button class="alpha-btn" data-letter="C">C</button>
+                    <button class="alpha-btn" data-letter="D">D</button>
+                    <button class="alpha-btn" data-letter="E">E</button>
+                    <button class="alpha-btn" data-letter="F">F</button>
+                    <button class="alpha-btn" data-letter="G">G</button>
+                    <button class="alpha-btn" data-letter="H">H</button>
+                    <button class="alpha-btn" data-letter="I">I</button>
+                    <button class="alpha-btn" data-letter="K">K</button>
+                    <button class="alpha-btn" data-letter="L">L</button>
+                    <button class="alpha-btn" data-letter="M">M</button>
+                    <button class="alpha-btn" data-letter="N">N</button>
+                    <button class="alpha-btn" data-letter="P">P</button>
+                    <button class="alpha-btn" data-letter="R">R</button>
+                    <button class="alpha-btn" data-letter="S">S</button>
+                    <button class="alpha-btn" data-letter="T">T</button>
+                    <button class="alpha-btn" data-letter="U">U</button>
+                    <button class="alpha-btn" data-letter="V">V</button>
+                </div>
+
+                <!-- Glossary Terms -->
+                <div class="glossary-list" id="glossary-list">
+                    <div class="glossary-item" data-letter="A">
+                        <h3>Autoimmune</h3>
+                        <p>A condition where the body's immune system mistakenly attacks its own healthy cells. In vitiligo, the immune system targets melanocytes.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="A">
+                        <h3>Acrofacial Vitiligo</h3>
+                        <p>A subtype of vitiligo that primarily affects the fingers, toes, and facial areas around the eyes and mouth.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="B">
+                        <h3>Broad-spectrum Sunscreen</h3>
+                        <p>Sunscreen that protects against both UVA and UVB rays. Essential for people with vitiligo to protect depigmented skin.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="C">
+                        <h3>Camouflage</h3>
+                        <p>Cosmetic products used to temporarily cover vitiligo patches to match surrounding skin tone.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="D">
+                        <h3>Depigmentation</h3>
+                        <p>The loss of skin color or pigment. In vitiligo, this creates white or light patches on the skin.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="D">
+                        <h3>Dermatologist</h3>
+                        <p>A medical doctor specializing in conditions of the skin, hair, and nails. The primary specialist for vitiligo treatment.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="E">
+                        <h3>Epidermis</h3>
+                        <p>The outermost layer of skin where melanocytes are located and where vitiligo patches appear.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="F">
+                        <h3>Focal Vitiligo</h3>
+                        <p>A type of vitiligo where depigmentation is limited to one or a few small areas of the body.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="G">
+                        <h3>Generalized Vitiligo</h3>
+                        <p>The most common type of vitiligo, characterized by widespread, symmetrical patches on both sides of the body.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="H">
+                        <h3>Hypopigmentation</h3>
+                        <p>Reduced pigmentation in the skin, resulting in lighter patches. Different from complete depigmentation.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="I">
+                        <h3>Immunotherapy</h3>
+                        <p>Treatment that modifies the immune system's response. Some vitiligo treatments work by suppressing the autoimmune attack on melanocytes.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="K">
+                        <h3>Koebner Phenomenon</h3>
+                        <p>The development of vitiligo patches at sites of skin injury or trauma, such as cuts, burns, or friction.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="L">
+                        <h3>Leukotrichia</h3>
+                        <p>White or gray hair that can occur in areas affected by vitiligo, including eyebrows, eyelashes, and scalp hair.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="M">
+                        <h3>Melanin</h3>
+                        <p>The natural pigment that gives color to skin, hair, and eyes. Produced by melanocytes.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="M">
+                        <h3>Melanocytes</h3>
+                        <p>Specialized cells in the skin that produce melanin. In vitiligo, these cells are destroyed or stop functioning.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="N">
+                        <h3>Non-segmental Vitiligo</h3>
+                        <p>The most common form of vitiligo, typically appearing symmetrically on both sides of the body and often progressive.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="P">
+                        <h3>Phototherapy</h3>
+                        <p>Treatment using controlled UV light exposure to stimulate repigmentation in vitiligo patches.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="P">
+                        <h3>Pigmentation</h3>
+                        <p>The coloring of skin, hair, or eyes due to the presence of melanin.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="R">
+                        <h3>Repigmentation</h3>
+                        <p>The return of normal skin color to areas affected by vitiligo, either naturally or through treatment.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="S">
+                        <h3>Segmental Vitiligo</h3>
+                        <p>A type of vitiligo that affects only one side or segment of the body, often appearing earlier in life and stabilizing quickly.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="S">
+                        <h3>SPF (Sun Protection Factor)</h3>
+                        <p>A measure of how well sunscreen protects against UVB rays. SPF 30+ is recommended for vitiligo patients.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="T">
+                        <h3>Topical Treatment</h3>
+                        <p>Medications applied directly to the skin, such as corticosteroid creams or calcineurin inhibitors used for vitiligo.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="U">
+                        <h3>Universal Vitiligo</h3>
+                        <p>A rare form of vitiligo where depigmentation affects most of the body (80% or more of skin surface).</p>
+                    </div>
+                    <div class="glossary-item" data-letter="U">
+                        <h3>UVB (Ultraviolet B)</h3>
+                        <p>A type of ultraviolet light used in phototherapy treatment for vitiligo. Narrowband UVB is most commonly used.</p>
+                    </div>
+                    <div class="glossary-item" data-letter="V">
+                        <h3>Vitiligo</h3>
+                        <p>A chronic skin condition characterized by loss of pigment, resulting in white patches on the skin. Affects 1-2% of the global population.</p>
+                    </div>
+                </div>
+
+                <p class="glossary-note reveal">This glossary is for educational purposes. Always consult a healthcare professional for medical advice.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="assets/images/vitiligo.png" alt="VitiCare" class="logo-img"><span class="logo-text">VitiCare</span>
+                    </a>
+                    <p class="footer-description">Celebrating human diversity and removing stigma around vitiligo.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Learn</h4>
+                        <ul>
+                            <li><a href="about-vitiligo.html">What is Vitiligo</a></li>
+                            <li><a href="types-causes.html">Types & Causes</a></li>
+                            <li><a href="glossary.html">Medical Glossary</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Tools</h4>
+                        <ul>
+                            <li><a href="quiz.html">Knowledge Quiz</a></li>
+                            <li><a href="resources.html">Resources</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>About</h4>
+                        <ul>
+                            <li><a href="about.html">Our Mission</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 VitiCare. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/components/navbar.js"></script>
+    <script src="js/components/loader.js"></script>
+    <script src="js/components/theme.js"></script>
+    <script src="js/components/animations.js"></script>
+    <script src="js/components/toast.js"></script>
+    <script src="js/components/search.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/components/accessibility.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/pages/glossary.js"></script>
+</body>
+</html>

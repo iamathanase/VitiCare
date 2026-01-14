@@ -1,0 +1,154 @@
+/* ============================================
+   MYTHS VS FACTS PAGE STYLES
+   ============================================ */
+
+.myths-section {
+    background: var(--background);
+}
+
+.myths-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+    .myths-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-5);
+    }
+}
+
+@media (min-width: 1024px) {
+    .myths-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-6);
+    }
+}
+
+/* Flip Card */
+.myth-card {
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+.myth-card-inner {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.myth-card.flipped .myth-card-inner {
+    transform: rotateY(180deg);
+}
+
+.myth-card-front,
+.myth-card-back {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    border-radius: var(--radius-2xl);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: var(--shadow-medium);
+}
+
+@media (min-width: 768px) {
+    .myth-card-front,
+    .myth-card-back {
+        border-radius: var(--radius-3xl);
+        padding: var(--space-8);
+    }
+}
+
+.myth-card-front {
+    background: hsla(0, 84%, 60%, 0.1);
+}
+
+.myth-card-back {
+    background: var(--success-light);
+    transform: rotateY(180deg);
+}
+
+.myth-emoji {
+    font-size: var(--text-3xl);
+    margin-bottom: var(--space-3);
+}
+
+@media (min-width: 768px) {
+    .myth-emoji {
+        font-size: var(--text-4xl);
+        margin-bottom: var(--space-4);
+    }
+}
+
+.myth-icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: var(--space-3);
+}
+
+@media (min-width: 768px) {
+    .myth-icon {
+        width: 48px;
+        height: 48px;
+        margin-bottom: var(--space-4);
+    }
+}
+
+.myth-card-front .myth-icon {
+    color: var(--error);
+}
+
+.myth-card-back .myth-icon {
+    color: var(--success);
+}
+
+.myth-text {
+    font-weight: 500;
+    font-size: var(--text-base);
+    color: var(--foreground);
+    margin-bottom: var(--space-3);
+}
+
+@media (min-width: 768px) {
+    .myth-text {
+        font-size: var(--text-lg);
+        margin-bottom: var(--space-4);
+    }
+}
+
+.myth-hint {
+    font-size: var(--text-xs);
+    color: var(--muted-foreground);
+}
+
+/* CTA Simple */
+.cta-simple {
+    background: var(--card);
+}
+
+.cta-simple .section-title {
+    margin-bottom: var(--space-6);
+}
+
+.cta-simple .cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-3);
+}
+
+@media (min-width: 768px) {
+    .cta-simple .cta-buttons {
+        gap: var(--space-4);
+    }
+}

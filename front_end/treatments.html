@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Overview of vitiligo treatment options including phototherapy, topical treatments, and surgical options. Educational information only.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages/treatments.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <title>Treatment Options - VitiCare</title>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <img src="assets/images/vitiligo.png" alt="VitiCare Logo" class="loader-logo-img"><div class="loader-text">VitiCare</div>
+            <div class="loader-bar"><span></span></div>
+        </div>
+    </div>
+
+    <header id="navbar" class="navbar">
+        <div class="container">
+            <nav class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/vitiligo.png" alt="VitiCare" class="logo-img"><span class="logo-text">VitiCare</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about-vitiligo.html" class="nav-link">What is Vitiligo</a></li>
+                    <li><a href="types-causes.html" class="nav-link">Types & Causes</a></li>
+                    <li><a href="myths-facts.html" class="nav-link">Myths vs Facts</a></li>
+                    <li><a href="stories.html" class="nav-link">Stories</a></li>
+                    <li><a href="resources.html" class="nav-link">Resources</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                        <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    </button>
+                    <a href="resources.html" class="btn btn-hero btn-sm">Get Support</a>
+                    <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle mobile menu"><span></span><span></span><span></span></button>
+                </div>
+            </nav>
+        </div>
+        <div class="mobile-menu" id="mobile-menu">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-vitiligo.html">What is Vitiligo</a></li>
+                <li><a href="types-causes.html">Types & Causes</a></li>
+                <li><a href="myths-facts.html">Myths vs Facts</a></li>
+                <li><a href="stories.html">Stories</a></li>
+                <li><a href="resources.html">Resources</a></li>
+            </ul>
+            <a href="resources.html" class="btn btn-hero btn-full">Get Support</a>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero page-hero-short">
+            <div class="page-hero-bg">
+                <div class="page-hero-gradient"></div>
+            </div>
+            <div class="container page-hero-content">
+                <h1 class="page-hero-title animate-fade-up">Treatment Options</h1>
+                <p class="page-hero-subtitle animate-fade-up-delay">Understanding available approaches</p>
+            </div>
+        </section>
+
+        <!-- Important Notice -->
+        <section class="notice-section">
+            <div class="container">
+                <div class="notice-card reveal">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                    </svg>
+                    <div>
+                        <strong>Medical Disclaimer</strong>
+                        <p>This information is for educational purposes only. Treatment decisions should always be made with a qualified dermatologist based on your individual situation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Treatment Overview -->
+        <section class="section treatment-overview">
+            <div class="container">
+                <div class="overview-intro reveal">
+                    <h2>Understanding Your Options</h2>
+                    <p>There is no one-size-fits-all treatment for vitiligo. The best approach depends on factors like the type and extent of vitiligo, your skin type, age, and personal preferences. Many people choose not to treat vitiligo at all, and that's a completely valid choice.</p>
+                </div>
+
+                <div class="treatment-categories stagger-children">
+                    <!-- Topical Treatments -->
+                    <div class="treatment-card reveal">
+                        <div class="treatment-header">
+                            <div class="treatment-icon">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path>
+                                </svg>
+                            </div>
+                            <h3>Topical Treatments</h3>
+                        </div>
+                        <p class="treatment-desc">Creams and ointments applied directly to the skin</p>
+                        <ul class="treatment-list">
+                            <li>
+                                <strong>Corticosteroids</strong>
+                                <span>May help restore pigment, especially in early stages</span>
+                            </li>
+                            <li>
+                                <strong>Calcineurin Inhibitors</strong>
+                                <span>Alternative for sensitive areas like face</span>
+                            </li>
+                            <li>
+                                <strong>Vitamin D Analogues</strong>
+                                <span>Sometimes used in combination with other treatments</span>
+                            </li>
+                        </ul>
+                        <div class="treatment-note">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                            Requires prescription and medical supervision
+                        </div>
+                    </div>
+
+                    <!-- Light Therapy -->
+                    <div class="treatment-card reveal">
+                        <div class="treatment-header">
+                            <div class="treatment-icon treatment-icon-yellow">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="5"></circle>
+                                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                                </svg>
+                            </div>
+                            <h3>Light Therapy (Phototherapy)</h3>
+                        </div>
+                        <p class="treatment-desc">Controlled UV light exposure to stimulate repigmentation</p>
+                        <ul class="treatment-list">
+                            <li>
+                                <strong>Narrowband UVB</strong>
+                                <span>Most common phototherapy, 2-3 times weekly</span>
+                            </li>
+                            <li>
+                                <strong>Excimer Laser</strong>
+                                <span>Targeted treatment for smaller areas</span>
+                            </li>
+                            <li>
+                                <strong>PUVA</strong>
+                                <span>Combines medication with UVA light</span>
+                            </li>
+                        </ul>
+                        <div class="treatment-note">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                            Requires multiple sessions over months
+                        </div>
+                    </div>
+
+                    <!-- Surgical Options -->
+                    <div class="treatment-card reveal">
+                        <div class="treatment-header">
+                            <div class="treatment-icon treatment-icon-blue">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                                </svg>
+                            </div>
+                            <h3>Surgical Options</h3>
+                        </div>
+                        <p class="treatment-desc">For stable vitiligo that hasn't responded to other treatments</p>
+                        <ul class="treatment-list">
+                            <li>
+                                <strong>Skin Grafting</strong>
+                                <span>Transplanting pigmented skin to affected areas</span>
+                            </li>
+                            <li>
+                                <strong>Melanocyte Transplant</strong>
+                                <span>Transplanting melanocytes from healthy skin</span>
+                            </li>
+                            <li>
+                                <strong>Micropigmentation</strong>
+                                <span>Tattooing pigment into the skin</span>
+                            </li>
+                        </ul>
+                        <div class="treatment-note">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                            Only for stable vitiligo; requires specialist evaluation
+                        </div>
+                    </div>
+
+                    <!-- Newer Treatments -->
+                    <div class="treatment-card reveal">
+                        <div class="treatment-header">
+                            <div class="treatment-icon treatment-icon-green">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                                </svg>
+                            </div>
+                            <h3>Newer Treatments</h3>
+                        </div>
+                        <p class="treatment-desc">Emerging options showing promise in research</p>
+                        <ul class="treatment-list">
+                            <li>
+                                <strong>JAK Inhibitors</strong>
+                                <span>FDA-approved topical option (Ruxolitinib)</span>
+                            </li>
+                            <li>
+                                <strong>Combination Therapies</strong>
+                                <span>Multiple treatments used together</span>
+                            </li>
+                            <li>
+                                <strong>Clinical Trials</strong>
+                                <span>Access to experimental treatments</span>
+                            </li>
+                        </ul>
+                        <div class="treatment-note">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                            Discuss with your dermatologist
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cosmetic Options -->
+        <section class="section cosmetic-section">
+            <div class="container">
+                <h2 class="section-title text-center reveal">Cosmetic Options</h2>
+                <p class="section-subtitle text-center reveal">Non-medical ways to manage appearance</p>
+                
+                <div class="cosmetic-grid stagger-children">
+                    <div class="cosmetic-card reveal">
+                        <h3>Camouflage Makeup</h3>
+                        <p>Specially formulated cosmetics that can cover vitiligo patches and match your skin tone. Waterproof options available.</p>
+                    </div>
+                    <div class="cosmetic-card reveal">
+                        <h3>Self-Tanners</h3>
+                        <p>Can help blend lighter patches with surrounding skin. Results are temporary and require regular application.</p>
+                    </div>
+                    <div class="cosmetic-card reveal">
+                        <h3>Depigmentation</h3>
+                        <p>For extensive vitiligo, some choose to lighten remaining pigmented skin for a more uniform appearance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Questions for Doctor -->
+        <section class="section questions-section">
+            <div class="container">
+                <div class="questions-card reveal">
+                    <h2>Questions to Ask Your Dermatologist</h2>
+                    <div class="questions-grid">
+                        <div class="question-item">
+                            <span class="question-number">1</span>
+                            <p>What type of vitiligo do I have?</p>
+                        </div>
+                        <div class="question-item">
+                            <span class="question-number">2</span>
+                            <p>What treatment options are suitable for me?</p>
+                        </div>
+                        <div class="question-item">
+                            <span class="question-number">3</span>
+                            <p>What results can I realistically expect?</p>
+                        </div>
+                        <div class="question-item">
+                            <span class="question-number">4</span>
+                            <p>What are the potential side effects?</p>
+                        </div>
+                        <div class="question-item">
+                            <span class="question-number">5</span>
+                            <p>How long will treatment take?</p>
+                        </div>
+                        <div class="question-item">
+                            <span class="question-number">6</span>
+                            <p>Are there any clinical trials I might qualify for?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section cta-simple">
+            <div class="container text-center">
+                <h2 class="section-title reveal">Need More Information?</h2>
+                <div class="cta-buttons reveal">
+                    <a href="resources.html" class="btn btn-primary">Find Resources</a>
+                    <a href="glossary.html" class="btn btn-soft">Medical Glossary</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="assets/images/vitiligo.png" alt="VitiCare" class="logo-img"><span class="logo-text">VitiCare</span>
+                    </a>
+                    <p class="footer-description">Celebrating human diversity and removing stigma around vitiligo.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Learn</h4>
+                        <ul>
+                            <li><a href="about-vitiligo.html">What is Vitiligo</a></li>
+                            <li><a href="types-causes.html">Types & Causes</a></li>
+                            <li><a href="treatments.html">Treatment Options</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Tools</h4>
+                        <ul>
+                            <li><a href="quiz.html">Knowledge Quiz</a></li>
+                            <li><a href="glossary.html">Medical Glossary</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>About</h4>
+                        <ul>
+                            <li><a href="about.html">Our Mission</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 VitiCare. All rights reserved.</p>
+                <p class="disclaimer">This website is for educational purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/components/navbar.js"></script>
+    <script src="js/components/loader.js"></script>
+    <script src="js/components/theme.js"></script>
+    <script src="js/components/animations.js"></script>
+    <script src="js/components/toast.js"></script>
+    <script src="js/components/search.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/components/accessibility.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

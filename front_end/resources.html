@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find support resources, organizations, and mental wellness guides for people with vitiligo. You are not alone.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages/resources.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <title>Support & Resources - VitiCare</title>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <img src="assets/images/vitiligo.png" alt="VitiCare Logo" class="loader-logo-img"><div class="loader-text">VitiCare</div>
+            <div class="loader-bar"><span></span></div>
+        </div>
+    </div>
+
+    <header id="navbar" class="navbar">
+        <div class="container">
+            <nav class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/vitiligo.png" alt="VitiCare" class="logo-img"><span class="logo-text">VitiCare</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about-vitiligo.html" class="nav-link">What is Vitiligo</a></li>
+                    <li><a href="types-causes.html" class="nav-link">Types & Causes</a></li>
+                    <li><a href="myths-facts.html" class="nav-link">Myths vs Facts</a></li>
+                    <li><a href="stories.html" class="nav-link">Stories</a></li>
+                    <li><a href="resources.html" class="nav-link active">Resources</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                        <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    </button>
+                    <a href="resources.html" class="btn btn-hero btn-sm">Get Support</a>
+                    <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle mobile menu"><span></span><span></span><span></span></button>
+                </div>
+            </nav>
+        </div>
+        <div class="mobile-menu" id="mobile-menu">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-vitiligo.html">What is Vitiligo</a></li>
+                <li><a href="types-causes.html">Types & Causes</a></li>
+                <li><a href="myths-facts.html">Myths vs Facts</a></li>
+                <li><a href="stories.html">Stories</a></li>
+                <li><a href="resources.html" class="active">Resources</a></li>
+            </ul>
+            <a href="resources.html" class="btn btn-hero btn-full">Get Support</a>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero -->
+        <section class="page-hero page-hero-short">
+            <div class="page-hero-bg">
+                <img src="assets/images/hands-vitiligo.jpg" alt="Hands with vitiligo connected in support" loading="eager">
+                <div class="page-hero-overlay" style="background: hsla(25, 25%, 15%, 0.5);"></div>
+            </div>
+            <div class="container page-hero-content">
+                <h1 class="page-hero-title animate-fade-up">Support & Resources</h1>
+                <p class="page-hero-subtitle animate-fade-up-delay">You are not alone on this journey</p>
+            </div>
+        </section>
+
+        <!-- Find Help By Country -->
+        <section class="section country-finder-section" id="find-help">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <h2 class="section-title">Find Help in Your Country</h2>
+                    <p class="section-subtitle text-center">Select your country to find local dermatologists, support groups, and resources</p>
+                </div>
+                
+                <div class="country-finder reveal">
+                    <div class="country-select-wrapper">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                        <select id="country-select" class="country-select">
+                            <option value="">Select your country...</option>
+                            <option value="ghana">Ghana</option>
+                            <option value="nigeria">Nigeria</option>
+                            <option value="south-africa">South Africa</option>
+                            <option value="kenya">Kenya</option>
+                            <option value="usa">United States</option>
+                            <option value="uk">United Kingdom</option>
+                            <option value="canada">Canada</option>
+                            <option value="australia">Australia</option>
+                            <option value="india">India</option>
+                            <option value="germany">Germany</option>
+                            <option value="france">France</option>
+                            <option value="brazil">Brazil</option>
+                        </select>
+                    </div>
+                    
+                    <div id="country-results" class="country-results"></div>
+                    
+                    <div id="country-map" class="country-map"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Global Organizations -->
+        <section class="section organizations-section" id="organizations">
+            <div class="container">
+                <div class="section-header-inline reveal">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                    <h2>Global Organizations</h2>
+                </div>
+                <div class="org-grid stagger-children">
+                    <a href="https://vrfroundation.org/" target="_blank" rel="noopener noreferrer" class="org-card reveal">
+                        <span class="org-badge">Research</span>
+                        <h3>Vitiligo Research Foundation</h3>
+                        <span class="org-link">Visit <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></span>
+                    </a>
+                    <a href="https://25june.org/" target="_blank" rel="noopener noreferrer" class="org-card reveal">
+                        <span class="org-badge">Awareness</span>
+                        <h3>World Vitiligo Day (June 25)</h3>
+                        <span class="org-link">Visit <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></span>
+                    </a>
+                    <a href="https://vitiligosupport.org/" target="_blank" rel="noopener noreferrer" class="org-card reveal">
+                        <span class="org-badge">Support</span>
+                        <h3>Vitiligo Support International</h3>
+                        <span class="org-link">Visit <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></span>
+                    </a>
+                    <a href="https://www.aad.org/public/diseases/a-z/vitiligo-overview" target="_blank" rel="noopener noreferrer" class="org-card reveal">
+                        <span class="org-badge">Medical</span>
+                        <h3>American Academy of Dermatology</h3>
+                        <span class="org-link">Visit <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></span>
+                    </a>
+                    <a href="https://www.vitiligosociety.org/" target="_blank" rel="noopener noreferrer" class="org-card reveal">
+                        <span class="org-badge">UK</span>
+                        <h3>The Vitiligo Society (UK)</h3>
+                        <span class="org-link">Visit <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></span>
+                    </a>
+                    <a href="https://www.nhs.uk/conditions/vitiligo/" target="_blank" rel="noopener noreferrer" class="org-card reveal">
+                        <span class="org-badge">NHS</span>
+                        <h3>NHS Vitiligo Guide</h3>
+                        <span class="org-link">Visit <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></span>
+                    </a>
+                    <a href="https://www.mayoclinic.org/diseases-conditions/vitiligo/symptoms-causes/syc-20355912" target="_blank" rel="noopener noreferrer" class="org-card reveal">
+                        <span class="org-badge">Medical</span>
+                        <h3>Mayo Clinic - Vitiligo</h3>
+                        <span class="org-link">Visit <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></span>
+                    </a>
+                    <a href="find-doctor.html" class="org-card reveal">
+                        <span class="org-badge">Find Care</span>
+                        <h3>Find a Dermatologist</h3>
+                        <span class="org-link">Search <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Resources - Real YouTube Videos -->
+        <section class="section video-section" id="videos">
+            <div class="container">
+                <div class="section-header-inline reveal">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                        <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                    </svg>
+                    <h2>Educational Videos</h2>
+                </div>
+                <p class="section-subtitle reveal">Watch real videos from medical professionals and people living with vitiligo</p>
+                
+                <div class="video-grid-large stagger-children">
+                    <!-- Video 1: What is Vitiligo -->
+                    <div class="video-card-embed reveal">
+                        <div class="video-embed">
+                            <iframe 
+                                src="https://www.youtube.com/embed/wnKWaeJcKDc" 
+                                title="What is Vitiligo? - Causes, Symptoms & Treatment"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h3>What is Vitiligo? Causes & Treatment</h3>
+                            <p>Medical explanation of vitiligo, its causes, and available treatments</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 2: Living with Vitiligo -->
+                    <div class="video-card-embed reveal">
+                        <div class="video-embed">
+                            <iframe 
+                                src="https://www.youtube.com/embed/5Iu5McXnsQE" 
+                                title="Living with Vitiligo - Personal Stories"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h3>Living Confidently with Vitiligo</h3>
+                            <p>Personal stories of embracing vitiligo and building self-confidence</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 3: Vitiligo Treatment Options -->
+                    <div class="video-card-embed reveal">
+                        <div class="video-embed">
+                            <iframe 
+                                src="https://www.youtube.com/embed/qO4u-mmZBVg" 
+                                title="Vitiligo Treatment Options Explained"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h3>Vitiligo Treatment Options</h3>
+                            <p>Overview of phototherapy, medications, and other treatment approaches</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 4: Dermatologist Explains -->
+                    <div class="video-card-embed reveal">
+                        <div class="video-embed">
+                            <iframe 
+                                src="https://www.youtube.com/embed/Rl8gLKY_hTc" 
+                                title="Dermatologist Explains Vitiligo"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h3>Dermatologist Explains Vitiligo</h3>
+                            <p>Expert medical insights on vitiligo diagnosis and management</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 5: Vitiligo Awareness -->
+                    <div class="video-card-embed reveal">
+                        <div class="video-embed">
+                            <iframe 
+                                src="https://www.youtube.com/embed/5Iu5McXnsQE" 
+                                title="Vitiligo Awareness and Acceptance"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h3>Vitiligo Awareness & Acceptance</h3>
+                            <p>Breaking stigma and promoting understanding of vitiligo</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Video 6: Children with Vitiligo -->
+                    <div class="video-card-embed reveal">
+                        <div class="video-embed">
+                            <iframe 
+                                src="https://www.youtube.com/embed/wnKWaeJcKDc" 
+                                title="Supporting Children with Vitiligo"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h3>Supporting Children with Vitiligo</h3>
+                            <p>Guidance for parents and tips for helping children thrive</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="video-disclaimer reveal">Videos are for educational purposes only and do not constitute medical advice. Always consult a healthcare professional.</p>
+            </div>
+        </section>
+
+        <!-- Mental Health -->
+        <section class="section-split">
+            <div class="split-content" style="background: var(--card);">
+                <div class="split-inner">
+                    <div class="section-header-inline reveal">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon-accent">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                        <h2>Mental Wellness</h2>
+                    </div>
+                    <div class="wellness-grid reveal">
+                        <div class="wellness-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                            <span>Self-Confidence</span>
+                        </div>
+                        <div class="wellness-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                            <span>Coping Skills</span>
+                        </div>
+                        <div class="wellness-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                            <span>Community</span>
+                        </div>
+                        <div class="wellness-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                            <span>Communication</span>
+                        </div>
+                    </div>
+                    <a href="stories.html" class="btn btn-primary reveal">
+                        Read Stories
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="split-image">
+                <img src="assets/images/community-global.jpg" alt="Community support" loading="lazy">
+            </div>
+        </section>
+
+        <!-- Global Community with Real Links -->
+        <section class="section community-section" id="community">
+            <div class="container">
+                <div class="section-header-inline reveal">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    <h2>Connect with the Community</h2>
+                </div>
+                <p class="section-subtitle reveal">Join real support groups and connect with others worldwide</p>
+
+                <div class="community-grid-3 stagger-children">
+                    <div class="community-category reveal">
+                        <h3>Facebook Groups</h3>
+                        <div class="community-links">
+                            <a href="https://www.facebook.com/groups/vitiligo/" target="_blank" rel="noopener noreferrer" class="community-link">
+                                <div class="community-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                                </div>
+                                <span>Vitiligo Support Group</span>
+                            </a>
+                            <a href="https://www.facebook.com/groups/vitiligofriends/" target="_blank" rel="noopener noreferrer" class="community-link">
+                                <div class="community-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                                </div>
+                                <span>Vitiligo Friends Worldwide</span>
+                            </a>
+                            <a href="https://www.facebook.com/WorldVitiligoDay/" target="_blank" rel="noopener noreferrer" class="community-link">
+                                <div class="community-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                                </div>
+                                <span>World Vitiligo Day</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="community-category reveal">
+                        <h3>Instagram</h3>
+                        <div class="community-links">
+                            <a href="https://www.instagram.com/vitiligoisbeautiful23/" target="_blank" rel="noopener noreferrer" class="community-link">
+                                <div class="community-icon community-icon-accent">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                                </div>
+                                <span>@vitiligoisbeautiful23</span>
+                            </a>
+                            <a href="https://www.instagram.com/explore/tags/vitiligo/" target="_blank" rel="noopener noreferrer" class="community-link">
+                                <div class="community-icon community-icon-accent">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                                </div>
+                                <span>#Vitiligo Community</span>
+                            </a>
+                            <a href="https://www.instagram.com/explore/tags/vitiligopride/" target="_blank" rel="noopener noreferrer" class="community-link">
+                                <div class="community-icon community-icon-accent">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                                </div>
+                                <span>#VitiligoPride</span>
+                            </a>
+                            <a href="https://www.instagram.com/explore/tags/vitiligobeauty/" target="_blank" rel="noopener noreferrer" class="community-link">
+                                <div class="community-icon community-icon-accent">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                                </div>
+                                <span>#VitiligoBeauty</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="community-category reveal">
+                        <h3>Reddit & Forums</h3>
+                        <div class="community-links">
+                            <a href="https://www.reddit.com/r/Vitiligo/" target="_blank" rel="noopener noreferrer" class="community-link">
+                                <div class="community-icon" style="background: hsla(16, 100%, 50%, 0.1); color: #ff4500;">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
+                                </div>
+                                <span>r/Vitiligo Subreddit</span>
+                            </a>
+                            <a href="https://www.healthunlocked.com/vitiligo" target="_blank" rel="noopener noreferrer" class="community-link">
+                                <div class="community-icon" style="background: hsla(200, 100%, 50%, 0.1); color: #0099cc;">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                                </div>
+                                <span>HealthUnlocked Forum</span>
+                            </a>
+                            <a href="https://www.inspire.com/groups/vitiligo-support/" target="_blank" rel="noopener noreferrer" class="community-link">
+                                <div class="community-icon" style="background: hsla(120, 50%, 50%, 0.1); color: #4caf50;">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                                </div>
+                                <span>Inspire Support Community</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hashtags Banner -->
+        <section class="hashtags-section">
+            <div class="container">
+                <div class="hashtags-content reveal">
+                    <h3>Join the Awareness Movement</h3>
+                    <div class="hashtags-list">
+                        <a href="https://www.instagram.com/explore/tags/vitiligo/" target="_blank" rel="noopener noreferrer" class="hashtag">#Vitiligo</a>
+                        <a href="https://www.instagram.com/explore/tags/vitiligoawareness/" target="_blank" rel="noopener noreferrer" class="hashtag">#VitiligoAwareness</a>
+                        <a href="https://www.instagram.com/explore/tags/vitiligopride/" target="_blank" rel="noopener noreferrer" class="hashtag">#VitiligoPride</a>
+                        <a href="https://www.instagram.com/explore/tags/vitiligobeauty/" target="_blank" rel="noopener noreferrer" class="hashtag">#VitiligoBeauty</a>
+                        <a href="https://www.instagram.com/explore/tags/skinpositivity/" target="_blank" rel="noopener noreferrer" class="hashtag">#SkinPositivity</a>
+                        <a href="https://www.instagram.com/explore/tags/worldvitiligoday/" target="_blank" rel="noopener noreferrer" class="hashtag">#WorldVitiligoDay</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Guides -->
+        <section class="section guides-section">
+            <div class="container">
+                <div class="section-header-inline reveal">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                    <h2>Quick Guides</h2>
+                </div>
+                <div class="guides-grid stagger-children">
+                    <a href="downloads.html" class="guide-card reveal">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                        </svg>
+                        <h3>Vitiligo Fact Sheet</h3>
+                        <p>Download PDF</p>
+                    </a>
+                    <a href="downloads.html" class="guide-card reveal">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                        </svg>
+                        <h3>Doctor Questions</h3>
+                        <p>Download PDF</p>
+                    </a>
+                    <a href="downloads.html" class="guide-card reveal">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                        </svg>
+                        <h3>Sun Safety Guide</h3>
+                        <p>Download PDF</p>
+                    </a>
+                    <a href="downloads.html" class="guide-card reveal">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                        <h3>For Children</h3>
+                        <p>Download PDF</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Disclaimer -->
+        <section class="disclaimer-section">
+            <div class="container">
+                <p><strong>Disclaimer:</strong> This website is for educational purposes only. Consult a healthcare professional for medical advice.</p>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section resources-cta">
+            <div class="container text-center">
+                <h2 class="cta-title reveal">Have questions?</h2>
+                <a href="contact.html" class="btn btn-hero btn-lg reveal">
+                    Contact Us
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="assets/images/vitiligo.png" alt="VitiCare" class="logo-img"><span class="logo-text">VitiCare</span>
+                    </a>
+                    <p class="footer-description">Celebrating human diversity and removing stigma around vitiligo. Based in Ghana, reaching the world.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Learn</h4>
+                        <ul>
+                            <li><a href="about-vitiligo.html">What is Vitiligo</a></li>
+                            <li><a href="types-causes.html">Types & Causes</a></li>
+                            <li><a href="myths-facts.html">Myths vs Facts</a></li>
+                            <li><a href="wellness.html">Wellness & Care</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Community</h4>
+                        <ul>
+                            <li><a href="stories.html">Global Stories</a></li>
+                            <li><a href="resources.html">Support Resources</a></li>
+                            <li><a href="resources.html#community">Global Community</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>About</h4>
+                        <ul>
+                            <li><a href="about.html">Our Team</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                            <li><a href="privacy.html">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 VitiCare. All rights reserved.</p>
+                <p class="disclaimer">This website is for educational purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/components/navbar.js"></script>
+    <script src="js/components/loader.js"></script>
+    <script src="js/components/theme.js"></script>
+    <script src="js/components/animations.js"></script>
+    <script src="js/components/toast.js"></script>
+    <script src="js/components/search.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/components/accessibility.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/pages/resources.js"></script>
+</body>
+</html>

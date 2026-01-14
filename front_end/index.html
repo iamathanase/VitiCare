@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VitiCare - A global educational platform celebrating human diversity, removing stigma, and empowering everyone to understand and embrace vitiligo.">
+    <meta name="keywords" content="vitiligo, skin condition, diversity, awareness, support, community, viticare">
+    <meta name="author" content="VitiCare">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#D4A853">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://viticare.org/">
+    <meta property="og:title" content="VitiCare - Celebrating Human Diversity">
+    <meta property="og:description" content="Every pattern tells a beautiful story. Join 70M+ people worldwide in celebrating vitiligo.">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="VitiCare - Celebrating Human Diversity">
+    <meta name="twitter:description" content="Every pattern tells a beautiful story.">
+    
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="VitiCare">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages/home.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://viticare.org/">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "VitiCare",
+        "url": "https://viticare.org",
+        "description": "A global educational platform celebrating human diversity and vitiligo awareness",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://viticare.org/search?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "VitiCare",
+        "url": "https://viticare.org",
+        "logo": "https://viticare.org/assets/images/vitiligo.png",
+        "sameAs": [
+            "https://twitter.com/viticare",
+            "https://facebook.com/viticare",
+            "https://instagram.com/vitiligoisbeautiful23"
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "name": "Vitiligo Education",
+        "about": {
+            "@type": "MedicalCondition",
+            "name": "Vitiligo",
+            "alternateName": "Leukoderma",
+            "description": "A chronic skin condition characterized by loss of pigment, resulting in white patches on the skin"
+        },
+        "audience": {
+            "@type": "MedicalAudience",
+            "audienceType": "Patient"
+        },
+        "reviewedBy": {
+            "@type": "Organization",
+            "name": "Medical Advisory Board"
+        }
+    }
+    </script>
+    
+    <title>VitiCare - Every Pattern Tells a Beautiful Story</title>
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <img src="assets/images/vitiligo.png" alt="VitiCare Logo" class="loader-logo-img">
+            <div class="loader-text">VitiCare</div>
+            <div class="loader-bar"><span></span></div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header id="navbar" class="navbar">
+        <div class="container">
+            <nav class="nav-wrapper">
+                <a href="index.html" class="logo" aria-label="VitiCare Home">
+                    <img src="assets/images/vitiligo.png" alt="VitiCare" class="logo-img">
+                    <span class="logo-text">VitiCare</span>
+                </a>
+                
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="about-vitiligo.html" class="nav-link">What is Vitiligo</a></li>
+                    <li><a href="types-causes.html" class="nav-link">Types & Causes</a></li>
+                    <li><a href="myths-facts.html" class="nav-link">Myths vs Facts</a></li>
+                    <li><a href="stories.html" class="nav-link">Stories</a></li>
+                    <li><a href="resources.html" class="nav-link">Resources</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                    <a href="resources.html" class="btn btn-hero btn-sm">Get Support</a>
+                    <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about-vitiligo.html">What is Vitiligo</a></li>
+                <li><a href="types-causes.html">Types & Causes</a></li>
+                <li><a href="myths-facts.html">Myths vs Facts</a></li>
+                <li><a href="stories.html">Stories</a></li>
+                <li><a href="resources.html">Resources</a></li>
+            </ul>
+            <a href="resources.html" class="btn btn-hero btn-full">Get Support</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <img src="assets/images/hero-vitiligo.jpg" alt="Diverse group of people with vitiligo celebrating their beauty" class="hero-image" loading="eager">
+                <div class="hero-overlay"></div>
+            </div>
+            
+            <!-- Animated particles -->
+            <div class="particles" id="particles"></div>
+            
+            <div class="container hero-content">
+                <h1 class="hero-title animate-fade-up">
+                    Every pattern tells a <span class="text-gradient italic">beautiful story</span>
+                </h1>
+                <p class="hero-subtitle animate-fade-up-delay">
+                    Join 70 million people worldwide in celebrating the unique beauty of vitiligo
+                </p>
+                <div class="hero-cta animate-fade-up-delay-2">
+                    <a href="about-vitiligo.html" class="btn btn-hero btn-lg">
+                        Discover Vitiligo
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="stories.html" class="btn btn-soft btn-lg">See Stories</a>
+                </div>
+            </div>
+            
+            <!-- Stats Bar -->
+            <div class="hero-stats">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-item" data-count="70">
+                            <span class="stat-number">70M+</span>
+                            <span class="stat-label">People worldwide</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Not contagious</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">∞</span>
+                            <span class="stat-label">Unique patterns</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Scroll indicator -->
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll to explore</span>
+            </div>
+        </section>
+
+        <!-- What Is Section -->
+        <section class="section-split" id="what-is">
+            <div class="split-image">
+                <img src="assets/images/hands-vitiligo.jpg" alt="Hands with vitiligo patterns touching in unity" loading="lazy">
+            </div>
+            <div class="split-content">
+                <div class="split-inner">
+                    <h2 class="section-title">
+                        A natural variation in <span class="text-gradient italic">human beauty</span>
+                    </h2>
+                    <p class="section-text">
+                        Vitiligo is a condition where skin loses its pigment in patches—creating 
+                        unique patterns as individual as fingerprints.
+                    </p>
+                    <div class="mini-stats">
+                        <div class="mini-stat">
+                            <span class="mini-stat-number">1-2%</span>
+                            <span class="mini-stat-label">of population</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-stat-number">Safe</span>
+                            <span class="mini-stat-label">not harmful</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-stat-number">All</span>
+                            <span class="mini-stat-label">ethnicities</span>
+                        </div>
+                    </div>
+                    <a href="about-vitiligo.html" class="btn btn-primary">
+                        Learn More
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="section features-section" id="features">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title text-center">Explore & Learn</h2>
+                    <p class="section-subtitle text-center">Discover everything about vitiligo through our comprehensive resources</p>
+                </div>
+                <div class="features-grid">
+                    <a href="types-causes.html" class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/science-melanin.jpg" alt="The Science of Vitiligo" loading="lazy">
+                        </div>
+                        <div class="feature-content">
+                            <h3>The Science</h3>
+                            <span class="feature-link">
+                                Explore
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </span>
+                        </div>
+                    </a>
+                    <a href="myths-facts.html" class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/portrait-woman-vitiligo.jpg" alt="Myths vs Facts" loading="lazy">
+                        </div>
+                        <div class="feature-content">
+                            <h3>Myths vs Facts</h3>
+                            <span class="feature-link">
+                                Explore
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </span>
+                        </div>
+                    </a>
+                    <a href="stories.html" class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/child-vitiligo.jpg" alt="Global Stories" loading="lazy">
+                        </div>
+                        <div class="feature-content">
+                            <h3>Global Stories</h3>
+                            <span class="feature-link">
+                                Explore
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </span>
+                        </div>
+                    </a>
+                    <a href="resources.html" class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/portrait-man-vitiligo.jpg" alt="Find Support" loading="lazy">
+                        </div>
+                        <div class="feature-content">
+                            <h3>Find Support</h3>
+                            <span class="feature-link">
+                                Explore
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </span>
+                        </div>
+                    </a>
+                    <a href="wellness.html" class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/community-global.jpg" alt="Wellness & Care" loading="lazy">
+                        </div>
+                        <div class="feature-content">
+                            <h3>Wellness & Care</h3>
+                            <span class="feature-link">
+                                Explore
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stories Preview Section -->
+        <section class="section-split section-split-reverse" id="stories-preview">
+            <div class="split-content">
+                <div class="split-inner">
+                    <h2 class="section-title">Voices from around the world</h2>
+                    <div class="testimonials">
+                        <div class="testimonial">
+                            <svg class="quote-icon" width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                            </svg>
+                            <p class="testimonial-text">"My vitiligo made me stand out—now I realize that's a gift."</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Amara O.</span>
+                                <span class="author-location">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    Nigeria
+                                </span>
+                            </div>
+                        </div>
+                        <div class="testimonial">
+                            <svg class="quote-icon" width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                            </svg>
+                            <p class="testimonial-text">"When I stopped hiding, everything changed."</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Sofia A.</span>
+                                <span class="author-location">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    Sweden
+                                </span>
+                            </div>
+                        </div>
+                        <div class="testimonial">
+                            <svg class="quote-icon" width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                            </svg>
+                            <p class="testimonial-text">"Education is the cure for stigma."</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Raj P.</span>
+                                <span class="author-location">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                    India
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="stories.html" class="btn btn-primary">
+                        Read All Stories
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="split-image">
+                <img src="assets/images/skin-pattern.jpg" alt="Close-up of beautiful vitiligo skin pattern" loading="lazy">
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section" id="cta">
+            <div class="cta-bg">
+                <img src="assets/images/community-global.jpg" alt="Global community of people with vitiligo" loading="lazy">
+                <div class="cta-overlay"></div>
+            </div>
+            <div class="container cta-content">
+                <h2 class="cta-title">You are not alone</h2>
+                <p class="cta-text">Join a global community celebrating diversity and embracing every pattern.</p>
+                <div class="cta-buttons">
+                    <a href="resources.html" class="btn btn-hero btn-lg">
+                        Get Support
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="stories.html" class="btn btn-outline-light btn-lg">Share Your Story</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section" id="newsletter">
+            <div class="container">
+                <div class="newsletter-content">
+                    <div class="newsletter-text">
+                        <h3>Stay Connected</h3>
+                        <p>Get updates on new resources, stories, and community events</p>
+                    </div>
+                    <form class="newsletter-form" id="newsletter-form" action="../back_end/api/newsletter.php" method="POST">
+                        <div class="form-group">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <input type="email" name="email" placeholder="Your email address" required aria-label="Email address">
+                        </div>
+                        <button type="submit" class="btn btn-hero">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="assets/images/vitiligo.png" alt="VitiCare" class="logo-img">
+                        <span class="logo-text">VitiCare</span>
+                    </a>
+                    <p class="footer-description">
+                        A global educational platform celebrating human diversity, 
+                        removing stigma, and empowering everyone to understand 
+                        and embrace vitiligo.
+                    </p>
+                    <p class="footer-made-with">
+                        Made with 
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" class="heart-icon">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                        for the global community
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Learn</h4>
+                        <ul>
+                            <li><a href="about-vitiligo.html">What is Vitiligo</a></li>
+                            <li><a href="types-causes.html">Types & Causes</a></li>
+                            <li><a href="myths-facts.html">Myths vs Facts</a></li>
+                            <li><a href="wellness.html">Wellness & Care</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Community</h4>
+                        <ul>
+                            <li><a href="stories.html">Global Stories</a></li>
+                            <li><a href="resources.html">Support Resources</a></li>
+                            <li><a href="resources.html#community">Global Community</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>About</h4>
+                        <ul>
+                            <li><a href="about.html">Our Team</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                            <li><a href="privacy.html">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 VitiCare. All rights reserved.</p>
+                <p class="disclaimer">This website is for educational purposes only. Consult a healthcare professional for medical advice.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- Toast Notifications -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/components/navbar.js"></script>
+    <script src="js/components/loader.js"></script>
+    <script src="js/components/theme.js"></script>
+    <script src="js/components/animations.js"></script>
+    <script src="js/components/particles.js"></script>
+    <script src="js/components/newsletter.js"></script>
+    <script src="js/components/toast.js"></script>
+    <script src="js/components/search.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/components/accessibility.js"></script>
+    <script src="js/main.js"></script>
+    
+    <!-- Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(reg => console.log('Service Worker registered'))
+                    .catch(err => console.log('Service Worker registration failed:', err));
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+# Apache Configuration - The Human Canvas Backend
+
+# Deny access to sensitive files
+<FilesMatch "^(config|logs)">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Deny access to .php files in config directory
+<Files "*.php">
+    <If "%{REQUEST_URI} =~ m#^/config/#">
+        Require all denied
+    </If>
+</Files>
+
+# Enable CORS for API
+<IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET, POST, PUT, DELETE, OPTIONS"
+    Header set Access-Control-Allow-Headers "Content-Type, Authorization"
+</IfModule>
+
+# Prevent directory listing
+Options -Indexes
+
+# PHP settings
+<IfModule mod_php.c>
+    php_flag display_errors off
+    php_flag log_errors on
+    php_value error_log logs/php_errors.log
+</IfModule>
+
+# Security headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>

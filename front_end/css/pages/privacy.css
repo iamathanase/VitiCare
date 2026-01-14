@@ -1,0 +1,101 @@
+/* ============================================
+   PRIVACY PAGE - VITICARE
+   ============================================ */
+
+/* Page Hero Small Variant */
+.page-hero-small {
+    min-height: 40vh;
+    padding-top: 120px;
+}
+
+.page-hero-small .page-hero-bg {
+    background: var(--gradient-warm);
+}
+
+/* Privacy Section */
+.privacy-section {
+    padding: var(--space-16) 0;
+}
+
+.privacy-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.privacy-updated {
+    font-size: var(--text-sm);
+    color: var(--muted-foreground);
+    margin-bottom: var(--space-8);
+    padding-bottom: var(--space-4);
+    border-bottom: 1px solid var(--border);
+}
+
+.privacy-block {
+    margin-bottom: var(--space-10);
+}
+
+.privacy-block h2 {
+    font-family: var(--font-serif);
+    font-size: var(--text-2xl);
+    font-weight: 600;
+    color: var(--foreground);
+    margin-bottom: var(--space-4);
+}
+
+.privacy-block h3 {
+    font-family: var(--font-sans);
+    font-size: var(--text-lg);
+    font-weight: 600;
+    color: var(--foreground);
+    margin-top: var(--space-6);
+    margin-bottom: var(--space-3);
+}
+
+.privacy-block p {
+    font-size: var(--text-base);
+    color: var(--muted-foreground);
+    line-height: var(--leading-relaxed);
+    margin-bottom: var(--space-4);
+}
+
+.privacy-block ul {
+    list-style: none;
+    padding: 0;
+    margin: var(--space-4) 0;
+}
+
+.privacy-block ul li {
+    position: relative;
+    padding-left: var(--space-6);
+    margin-bottom: var(--space-2);
+    font-size: var(--text-base);
+    color: var(--muted-foreground);
+    line-height: var(--leading-relaxed);
+}
+
+.privacy-block ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 6px;
+    height: 6px;
+    background: var(--primary);
+    border-radius: var(--radius-full);
+}
+
+.privacy-block a {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    transition: color var(--transition-fast);
+}
+
+.privacy-block a:hover {
+    color: var(--primary-dark);
+}
+
+.privacy-block .btn {
+    text-decoration: none;
+    margin-top: var(--space-4);
+}

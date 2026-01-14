@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about nutrition, skin care, and sun protection for people with vitiligo. Educational guidance for overall wellness.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages/wellness.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <title>Wellness & Care - VitiCare</title>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <img src="assets/images/vitiligo.png" alt="VitiCare Logo" class="loader-logo-img"><div class="loader-text">VitiCare</div>
+            <div class="loader-bar"><span></span></div>
+        </div>
+    </div>
+
+    <header id="navbar" class="navbar">
+        <div class="container">
+            <nav class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/vitiligo.png" alt="VitiCare" class="logo-img"><span class="logo-text">VitiCare</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about-vitiligo.html" class="nav-link">What is Vitiligo</a></li>
+                    <li><a href="types-causes.html" class="nav-link">Types & Causes</a></li>
+                    <li><a href="myths-facts.html" class="nav-link">Myths vs Facts</a></li>
+                    <li><a href="stories.html" class="nav-link">Stories</a></li>
+                    <li><a href="resources.html" class="nav-link">Resources</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                        <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    </button>
+                    <a href="resources.html" class="btn btn-hero btn-sm">Get Support</a>
+                    <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle mobile menu"><span></span><span></span><span></span></button>
+                </div>
+            </nav>
+        </div>
+        <div class="mobile-menu" id="mobile-menu">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-vitiligo.html">What is Vitiligo</a></li>
+                <li><a href="types-causes.html">Types & Causes</a></li>
+                <li><a href="myths-facts.html">Myths vs Facts</a></li>
+                <li><a href="stories.html">Stories</a></li>
+                <li><a href="resources.html">Resources</a></li>
+            </ul>
+            <a href="resources.html" class="btn btn-hero btn-full">Get Support</a>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero -->
+        <section class="page-hero page-hero-short">
+            <div class="page-hero-bg">
+                <div class="page-hero-gradient"></div>
+            </div>
+            <div class="container page-hero-content">
+                <h1 class="page-hero-title animate-fade-up">Wellness & Care</h1>
+                <p class="page-hero-subtitle animate-fade-up-delay">Supporting your overall health and wellbeing</p>
+            </div>
+        </section>
+
+        <!-- Important Notice -->
+        <section class="notice-section">
+            <div class="container">
+                <div class="notice-card reveal">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                    </svg>
+                    <p>The information on this page is for educational purposes only. It does not replace professional medical advice. Always consult a healthcare provider before making changes to your diet or skincare routine.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nutrition Section -->
+        <section class="section nutrition-section" id="nutrition">
+            <div class="container">
+                <div class="section-header-inline reveal">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                        <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                        <line x1="6" y1="1" x2="6" y2="4"></line>
+                        <line x1="10" y1="1" x2="10" y2="4"></line>
+                        <line x1="14" y1="1" x2="14" y2="4"></line>
+                    </svg>
+                    <h2>Nutrition That Supports Skin & Immune Health</h2>
+                </div>
+                
+                <p class="section-intro reveal">While no diet can cure vitiligo, eating a balanced, nutrient-rich diet supports your overall health and helps your body function optimally alongside any medical care you may be receiving.</p>
+
+                <div class="nutrition-grid stagger-children">
+                    <div class="nutrition-card reveal">
+                        <div class="nutrition-icon nutrition-icon-red">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                            </svg>
+                        </div>
+                        <h3>Fruits</h3>
+                        <ul>
+                            <li>Blueberries</li>
+                            <li>Strawberries</li>
+                            <li>Apples</li>
+                            <li>Pomegranate</li>
+                            <li>Oranges</li>
+                        </ul>
+                    </div>
+
+                    <div class="nutrition-card reveal">
+                        <div class="nutrition-icon nutrition-icon-green">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2a10 10 0 1 0 10 10H12V2z"></path>
+                            </svg>
+                        </div>
+                        <h3>Vegetables</h3>
+                        <ul>
+                            <li>Spinach</li>
+                            <li>Kale</li>
+                            <li>Broccoli</li>
+                            <li>Carrots</li>
+                            <li>Tomatoes</li>
+                        </ul>
+                    </div>
+
+                    <div class="nutrition-card reveal">
+                        <div class="nutrition-icon nutrition-icon-brown">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <ellipse cx="12" cy="12" rx="10" ry="6"></ellipse>
+                            </svg>
+                        </div>
+                        <h3>Nuts & Seeds</h3>
+                        <ul>
+                            <li>Almonds</li>
+                            <li>Walnuts</li>
+                            <li>Pumpkin seeds</li>
+                            <li>Sunflower seeds</li>
+                            <li>Flaxseeds</li>
+                        </ul>
+                    </div>
+
+                    <div class="nutrition-card reveal">
+                        <div class="nutrition-icon nutrition-icon-orange">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3>Protein Sources</h3>
+                        <ul>
+                            <li>Eggs</li>
+                            <li>Lentils</li>
+                            <li>Chickpeas</li>
+                            <li>Quinoa</li>
+                            <li>Lean poultry</li>
+                        </ul>
+                    </div>
+
+                    <div class="nutrition-card reveal">
+                        <div class="nutrition-icon nutrition-icon-yellow">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path>
+                            </svg>
+                        </div>
+                        <h3>Healthy Fats</h3>
+                        <ul>
+                            <li>Olive oil</li>
+                            <li>Avocado</li>
+                            <li>Coconut oil</li>
+                        </ul>
+                    </div>
+
+                    <div class="nutrition-card reveal">
+                        <div class="nutrition-icon nutrition-icon-blue">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                            </svg>
+                        </div>
+                        <h3>Omega-3 & Hydration</h3>
+                        <ul>
+                            <li>Salmon</li>
+                            <li>Sardines</li>
+                            <li>Water</li>
+                            <li>Green tea</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="disclaimer-box reveal">
+                    <p>These foods do not cure vitiligo. They support general health and may help the body function optimally alongside medical care.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vitamins Section -->
+        <section class="section vitamins-section">
+            <div class="container">
+                <div class="vitamins-card reveal">
+                    <div class="vitamins-header">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+                        </svg>
+                        <h3>Important Nutrients for General Skin Health</h3>
+                    </div>
+                    <div class="vitamins-grid">
+                        <div class="vitamin-item">
+                            <span class="vitamin-name">Vitamin D</span>
+                            <span class="vitamin-desc">Supports immune function</span>
+                        </div>
+                        <div class="vitamin-item">
+                            <span class="vitamin-name">Vitamin B12</span>
+                            <span class="vitamin-desc">Supports cell health</span>
+                        </div>
+                        <div class="vitamin-item">
+                            <span class="vitamin-name">Folate</span>
+                            <span class="vitamin-desc">Supports cell production</span>
+                        </div>
+                        <div class="vitamin-item">
+                            <span class="vitamin-name">Zinc</span>
+                            <span class="vitamin-desc">Supports skin repair</span>
+                        </div>
+                        <div class="vitamin-item">
+                            <span class="vitamin-name">Copper</span>
+                            <span class="vitamin-desc">Supports melanin production</span>
+                        </div>
+                        <div class="vitamin-item">
+                            <span class="vitamin-name">Vitamin C</span>
+                            <span class="vitamin-desc">Antioxidant support</span>
+                        </div>
+                    </div>
+                    <p class="vitamins-note">Always consult a healthcare professional before starting any supplements.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skin Care Section -->
+        <section class="section skincare-section" id="skincare">
+            <div class="container">
+                <div class="section-header-inline reveal">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path>
+                        <path d="M12 6v6l4 2"></path>
+                    </svg>
+                    <h2>Daily Skin Care Tips</h2>
+                </div>
+
+                <div class="skincare-grid stagger-children">
+                    <div class="skincare-card reveal">
+                        <div class="skincare-number">1</div>
+                        <h3>Moisturize Daily</h3>
+                        <p>Keep your skin hydrated with gentle, fragrance-free moisturizers to prevent dryness and maintain skin barrier health.</p>
+                    </div>
+                    <div class="skincare-card reveal">
+                        <div class="skincare-number">2</div>
+                        <h3>Choose Gentle Products</h3>
+                        <p>Avoid harsh or unverified skin products. Look for dermatologist-recommended, hypoallergenic options.</p>
+                    </div>
+                    <div class="skincare-card reveal">
+                        <div class="skincare-number">3</div>
+                        <h3>Be Gentle</h3>
+                        <p>Treat all skin areas gently, especially depigmented patches. Avoid scrubbing or using abrasive products.</p>
+                    </div>
+                    <div class="skincare-card reveal">
+                        <div class="skincare-number">4</div>
+                        <h3>Consult Professionals</h3>
+                        <p>Always consult a dermatologist before using medicated creams or trying new treatments.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sun Protection Section -->
+        <section class="section-split">
+            <div class="split-content" style="background: var(--card);">
+                <div class="split-inner">
+                    <div class="section-header-inline reveal">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon-warning">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <h2>Sun Protection Is Essential</h2>
+                    </div>
+                    <p class="section-text reveal">Depigmented skin lacks natural sun protection and can burn more easily. Protecting your skin from UV rays is one of the most important daily habits.</p>
+                    
+                    <ul class="sun-tips reveal">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Use broad-spectrum sunscreen (SPF 30 or higher)
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Protect against both UVA and UVB rays
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Reapply sunscreen every 2 hours when outdoors
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Wear protective clothing when possible
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Seek shade during peak sun hours (10am-4pm)
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="split-image">
+                <img src="assets/images/sun-protection.jpg" alt="Sun protection and skincare" loading="lazy">
+                <div class="split-image-overlay"></div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section cta-simple">
+            <div class="container text-center">
+                <h2 class="section-title reveal">Want to learn more?</h2>
+                <div class="cta-buttons reveal">
+                    <a href="resources.html" class="btn btn-primary">
+                        Find Resources
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="myths-facts.html" class="btn btn-soft">Myths vs Facts</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="assets/images/vitiligo.png" alt="VitiCare" class="logo-img"><span class="logo-text">VitiCare</span>
+                    </a>
+                    <p class="footer-description">Celebrating human diversity and removing stigma around vitiligo.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Learn</h4>
+                        <ul>
+                            <li><a href="about-vitiligo.html">What is Vitiligo</a></li>
+                            <li><a href="types-causes.html">Types & Causes</a></li>
+                            <li><a href="myths-facts.html">Myths vs Facts</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Wellness</h4>
+                        <ul>
+                            <li><a href="wellness.html">Nutrition & Care</a></li>
+                            <li><a href="resources.html">Support Resources</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Community</h4>
+                        <ul>
+                            <li><a href="stories.html">Global Stories</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 VitiCare. All rights reserved.</p>
+                <p class="disclaimer">This website is for educational purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/components/navbar.js"></script>
+    <script src="js/components/loader.js"></script>
+    <script src="js/components/theme.js"></script>
+    <script src="js/components/animations.js"></script>
+    <script src="js/components/toast.js"></script>
+    <script src="js/components/search.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/components/accessibility.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

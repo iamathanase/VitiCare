@@ -1,0 +1,331 @@
+/* ============================================
+   WELLNESS PAGE STYLES
+   ============================================ */
+
+/* Page Hero Gradient Background */
+.page-hero-gradient {
+    position: absolute;
+    inset: 0;
+    background: var(--gradient-warm);
+    opacity: 0.9;
+}
+
+/* Notice Section */
+.notice-section {
+    padding: var(--space-8) 0;
+    background: var(--background);
+}
+
+.notice-card {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-4);
+    padding: var(--space-6);
+    background: hsla(var(--info-light), 0.5);
+    background: hsl(199, 89%, 95%);
+    border-radius: var(--radius-2xl);
+    border-left: 4px solid var(--info);
+}
+
+.notice-card svg {
+    color: var(--info);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.notice-card p {
+    font-size: var(--text-sm);
+    color: var(--foreground);
+    line-height: var(--leading-relaxed);
+}
+
+/* Section Intro */
+.section-intro {
+    font-size: var(--text-lg);
+    color: var(--muted-foreground);
+    max-width: 700px;
+    margin-bottom: var(--space-10);
+    line-height: var(--leading-relaxed);
+}
+
+/* Nutrition Section */
+.nutrition-section {
+    background: var(--background);
+}
+
+.nutrition-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-6);
+    margin-bottom: var(--space-8);
+}
+
+.nutrition-card {
+    background: var(--card);
+    border-radius: var(--radius-2xl);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-soft);
+    transition: all var(--transition-base);
+}
+
+.nutrition-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-medium);
+}
+
+.nutrition-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--space-4);
+}
+
+.nutrition-icon-red {
+    background: hsl(0, 84%, 92%);
+    color: hsl(0, 84%, 50%);
+}
+
+.nutrition-icon-green {
+    background: hsl(142, 76%, 90%);
+    color: hsl(142, 76%, 36%);
+}
+
+.nutrition-icon-brown {
+    background: hsl(30, 40%, 90%);
+    color: hsl(30, 40%, 40%);
+}
+
+.nutrition-icon-orange {
+    background: hsl(25, 75%, 90%);
+    color: hsl(25, 75%, 50%);
+}
+
+.nutrition-icon-yellow {
+    background: hsl(45, 90%, 88%);
+    color: hsl(45, 90%, 40%);
+}
+
+.nutrition-icon-blue {
+    background: hsl(199, 89%, 90%);
+    color: hsl(199, 89%, 48%);
+}
+
+.nutrition-card h3 {
+    font-family: var(--font-serif);
+    font-size: var(--text-xl);
+    font-weight: 500;
+    color: var(--foreground);
+    margin-bottom: var(--space-4);
+}
+
+.nutrition-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nutrition-card ul li {
+    padding: var(--space-2) 0;
+    font-size: var(--text-sm);
+    color: var(--muted-foreground);
+    border-bottom: 1px solid var(--border);
+}
+
+.nutrition-card ul li:last-child {
+    border-bottom: none;
+}
+
+/* Disclaimer Box */
+.disclaimer-box {
+    background: var(--muted);
+    border-radius: var(--radius-xl);
+    padding: var(--space-5);
+    text-align: center;
+}
+
+.disclaimer-box p {
+    font-size: var(--text-sm);
+    color: var(--muted-foreground);
+    font-style: italic;
+}
+
+/* Vitamins Section */
+.vitamins-section {
+    background: var(--background-alt);
+    padding: var(--space-16) 0;
+}
+
+.vitamins-card {
+    background: var(--card);
+    border-radius: var(--radius-2xl);
+    padding: var(--space-8);
+    box-shadow: var(--shadow-soft);
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.vitamins-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-6);
+}
+
+.vitamins-header svg {
+    color: var(--accent);
+}
+
+.vitamins-header h3 {
+    font-family: var(--font-serif);
+    font-size: var(--text-xl);
+    font-weight: 500;
+    color: var(--foreground);
+}
+
+.vitamins-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-4);
+    margin-bottom: var(--space-6);
+}
+
+.vitamin-item {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-4);
+    background: var(--background);
+    border-radius: var(--radius-xl);
+}
+
+.vitamin-name {
+    font-weight: 600;
+    color: var(--foreground);
+    margin-bottom: var(--space-1);
+}
+
+.vitamin-desc {
+    font-size: var(--text-sm);
+    color: var(--muted-foreground);
+}
+
+.vitamins-note {
+    font-size: var(--text-sm);
+    color: var(--muted-foreground);
+    text-align: center;
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--border);
+}
+
+/* Skincare Section */
+.skincare-section {
+    background: var(--background);
+}
+
+.skincare-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-6);
+}
+
+.skincare-card {
+    background: var(--card);
+    border-radius: var(--radius-2xl);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-soft);
+    transition: all var(--transition-base);
+    position: relative;
+}
+
+.skincare-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-medium);
+}
+
+.skincare-number {
+    position: absolute;
+    top: var(--space-4);
+    right: var(--space-4);
+    width: 32px;
+    height: 32px;
+    background: var(--gradient-warm);
+    color: var(--primary-foreground);
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: var(--text-sm);
+}
+
+.skincare-card h3 {
+    font-family: var(--font-serif);
+    font-size: var(--text-lg);
+    font-weight: 500;
+    color: var(--foreground);
+    margin-bottom: var(--space-3);
+    padding-right: var(--space-10);
+}
+
+.skincare-card p {
+    font-size: var(--text-sm);
+    color: var(--muted-foreground);
+    line-height: var(--leading-relaxed);
+}
+
+/* Sun Tips */
+.sun-tips {
+    list-style: none;
+    padding: 0;
+    margin: var(--space-6) 0;
+}
+
+.sun-tips li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-3);
+    padding: var(--space-3) 0;
+    font-size: var(--text-base);
+    color: var(--foreground);
+}
+
+.sun-tips li svg {
+    color: var(--success);
+    flex-shrink: 0;
+    margin-top: 4px;
+}
+
+/* Icon Warning */
+.icon-warning {
+    color: var(--warning) !important;
+}
+
+/* Split Image Overlay */
+.split-image-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, var(--card) 0%, transparent 20%);
+}
+
+/* CTA Simple */
+.cta-simple {
+    background: var(--background-alt);
+    padding: var(--space-16) 0;
+}
+
+.cta-simple .section-title {
+    font-family: var(--font-serif);
+    font-size: var(--text-3xl);
+    font-weight: 500;
+    color: var(--foreground);
+    margin-bottom: var(--space-6);
+}
+
+.cta-buttons {
+    display: flex;
+    gap: var(--space-4);
+    justify-content: center;
+    flex-wrap: wrap;
+}

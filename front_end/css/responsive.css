@@ -1,0 +1,513 @@
+/* ============================================
+   RESPONSIVE STYLES - VITICARE
+   Mobile-First Breakpoints
+   ============================================ */
+
+/* ========== EXTRA SMALL DEVICES (< 640px) ========== */
+
+@media (max-width: 639px) {
+    .container {
+        padding-left: var(--space-4);
+        padding-right: var(--space-4);
+    }
+    
+    /* Section spacing */
+    .section {
+        padding-top: var(--space-12);
+        padding-bottom: var(--space-12);
+    }
+    
+    .hero-title {
+        font-size: var(--text-3xl);
+    }
+    
+    .hero-subtitle {
+        font-size: var(--text-base);
+        padding: 0 var(--space-2);
+    }
+    
+    .stats-grid {
+        gap: var(--space-4);
+    }
+    
+    .stat-number {
+        font-size: var(--text-xl);
+    }
+    
+    .stat-label {
+        font-size: var(--text-xs);
+    }
+    
+    .mini-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-2);
+    }
+    
+    .mini-stat {
+        padding: var(--space-3);
+    }
+    
+    .mini-stat-number {
+        font-size: var(--text-lg);
+    }
+    
+    .mini-stat-label {
+        font-size: 0.65rem;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+    
+    .feature-card {
+        aspect-ratio: 16/9;
+        border-radius: var(--radius-2xl);
+    }
+    
+    .testimonials {
+        gap: var(--space-4);
+    }
+    
+    .testimonial {
+        flex-direction: column;
+        gap: var(--space-2);
+    }
+    
+    .testimonial-text {
+        font-size: var(--text-base);
+    }
+    
+    .newsletter-form {
+        flex-direction: column;
+    }
+    
+    .newsletter-form .btn {
+        width: 100%;
+    }
+    
+    .footer-links {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-6);
+    }
+    
+    .footer-column h4 {
+        font-size: var(--text-base);
+        margin-bottom: var(--space-3);
+    }
+    
+    .cta-title {
+        font-size: var(--text-2xl);
+    }
+    
+    .cta-text {
+        font-size: var(--text-base);
+        padding: 0 var(--space-2);
+    }
+    
+    /* Hide desktop CTA button in navbar */
+    .nav-actions .btn {
+        display: none;
+    }
+    
+    /* Page hero adjustments */
+    .page-hero {
+        height: 50vh;
+        min-height: 350px;
+    }
+    
+    .page-hero-short {
+        height: 40vh;
+        min-height: 280px;
+    }
+    
+    .page-hero-title {
+        font-size: var(--text-3xl);
+    }
+    
+    .page-hero-subtitle {
+        font-size: var(--text-base);
+    }
+    
+    .page-hero-content {
+        padding-bottom: var(--space-10);
+        padding-top: var(--space-20);
+    }
+    
+    /* Section headers */
+    .section-header {
+        margin-bottom: var(--space-8);
+    }
+    
+    .section-title {
+        font-size: var(--text-2xl);
+    }
+    
+    .section-subtitle {
+        font-size: var(--text-base);
+    }
+    
+    /* Split sections */
+    .split-content {
+        padding: var(--space-8) var(--space-4);
+    }
+    
+    .split-inner {
+        max-width: 100%;
+    }
+    
+    .split-inner .section-title {
+        font-size: var(--text-2xl);
+    }
+    
+    .split-inner .section-text {
+        font-size: var(--text-base);
+    }
+    
+    /* Cards */
+    .card {
+        padding: var(--space-4);
+    }
+    
+    /* Team grid */
+    .team-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+    
+    .team-card {
+        padding: var(--space-6);
+    }
+    
+    /* Story cards */
+    .stories-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .story-content {
+        padding: var(--space-4);
+    }
+    
+    /* CTA section */
+    .cta-section {
+        margin: var(--space-4);
+        border-radius: var(--radius-2xl);
+        min-height: 50vh;
+    }
+    
+    .cta-content {
+        padding: var(--space-10) var(--space-4);
+    }
+    
+    /* Buttons */
+    .btn-lg {
+        padding: var(--space-3) var(--space-6);
+        font-size: var(--text-sm);
+    }
+    
+    .cta-buttons {
+        gap: var(--space-3);
+    }
+    
+    /* Accessibility panel */
+    .a11y-panel {
+        bottom: var(--space-16);
+        right: var(--space-4);
+    }
+    
+    .a11y-panel-content {
+        width: 260px;
+        right: -10px;
+    }
+}
+
+/* ========== SMALL DEVICES (640px - 767px) ========== */
+
+@media (min-width: 640px) and (max-width: 767px) {
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-4);
+    }
+    
+    .feature-card {
+        aspect-ratio: 4/5;
+    }
+    
+    .mini-stats {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .stories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .page-hero {
+        height: 55vh;
+    }
+    
+    .cta-section {
+        margin: var(--space-6);
+    }
+}
+
+/* ========== MEDIUM DEVICES (768px - 1023px) ========== */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .container {
+        padding-left: var(--space-8);
+        padding-right: var(--space-8);
+    }
+    
+    .section-split {
+        grid-template-columns: 1fr;
+    }
+    
+    .split-image {
+        min-height: 50vh;
+        order: 1;
+    }
+    
+    .split-content {
+        padding: var(--space-12);
+        order: 2;
+    }
+    
+    .section-split-reverse .split-image {
+        order: 1;
+    }
+    
+    .section-split-reverse .split-content {
+        order: 2;
+    }
+    
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-5);
+    }
+    
+    .feature-card {
+        aspect-ratio: 4/5;
+    }
+    
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .stories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .page-hero {
+        height: 60vh;
+    }
+    
+    .cta-section {
+        margin: var(--space-8);
+    }
+}
+
+/* ========== LARGE DEVICES (1024px - 1279px) ========== */
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+    .nav-links {
+        gap: 0;
+    }
+    
+    .nav-link {
+        padding: var(--space-2) var(--space-3);
+        font-size: var(--text-xs);
+    }
+}
+
+/* ========== EXTRA LARGE DEVICES (1280px+) ========== */
+
+@media (min-width: 1280px) {
+    .container {
+        max-width: var(--container-xl);
+    }
+    
+    .hero-title {
+        font-size: var(--text-7xl);
+    }
+    
+    .section-title {
+        font-size: var(--text-5xl);
+    }
+}
+
+/* ========== 2XL DEVICES (1536px+) ========== */
+
+@media (min-width: 1536px) {
+    .container {
+        max-width: var(--container-2xl);
+    }
+}
+
+/* ========== LANDSCAPE MOBILE ========== */
+
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero {
+        min-height: auto;
+        padding: var(--space-20) 0 var(--space-32);
+    }
+    
+    .hero-stats {
+        position: relative;
+    }
+    
+    .scroll-indicator {
+        display: none;
+    }
+}
+
+/* ========== HIGH DPI DISPLAYS ========== */
+
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    /* Sharper borders and shadows for retina displays */
+    .card,
+    .btn,
+    .feature-card {
+        -webkit-font-smoothing: antialiased;
+    }
+}
+
+/* ========== PRINT STYLES ========== */
+
+@media print {
+    .navbar,
+    .mobile-menu,
+    .back-to-top,
+    .scroll-indicator,
+    .particles,
+    .newsletter-section,
+    .theme-toggle {
+        display: none !important;
+    }
+    
+    .hero {
+        min-height: auto;
+        padding: var(--space-8) 0;
+    }
+    
+    .hero-bg {
+        display: none;
+    }
+    
+    .hero-title,
+    .hero-subtitle {
+        color: var(--foreground);
+    }
+    
+    .section-split {
+        grid-template-columns: 1fr;
+    }
+    
+    .split-image {
+        max-height: 300px;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.5;
+    }
+    
+    a {
+        text-decoration: underline;
+    }
+    
+    .btn {
+        border: 1px solid var(--foreground);
+        background: transparent !important;
+        color: var(--foreground) !important;
+    }
+}
+
+/* ========== REDUCED MOTION ========== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+    
+    .particles {
+        display: none;
+    }
+    
+    .scroll-indicator {
+        animation: none;
+    }
+    
+    .reveal,
+    .reveal-left,
+    .reveal-right,
+    .reveal-scale {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* ========== DARK MODE SPECIFIC ========== */
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+        --background: hsl(25, 20%, 8%);
+        --background-alt: hsl(25, 18%, 12%);
+        --foreground: hsl(30, 20%, 95%);
+        --card: hsl(25, 18%, 12%);
+        --card-foreground: hsl(30, 20%, 95%);
+        --muted: hsl(25, 15%, 18%);
+        --muted-foreground: hsl(30, 15%, 60%);
+        --border: hsl(25, 15%, 20%);
+    }
+}
+
+/* ========== TOUCH DEVICES ========== */
+
+@media (hover: none) and (pointer: coarse) {
+    .btn:hover {
+        transform: none;
+    }
+    
+    .feature-card:hover {
+        transform: none;
+    }
+    
+    .feature-card:hover .feature-image img {
+        transform: none;
+    }
+    
+    .hover-lift:hover,
+    .hover-scale:hover {
+        transform: none;
+    }
+    
+    /* Larger touch targets */
+    .nav-link {
+        padding: var(--space-3) var(--space-4);
+    }
+    
+    .mobile-nav-links li a {
+        padding: var(--space-4);
+    }
+}
+
+/* ========== FOCUS VISIBLE (Keyboard Navigation) ========== */
+
+@media (hover: hover) {
+    .btn:focus:not(:focus-visible) {
+        outline: none;
+    }
+    
+    .nav-link:focus:not(:focus-visible) {
+        outline: none;
+    }
+}

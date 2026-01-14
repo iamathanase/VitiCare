@@ -1,0 +1,194 @@
+/* ============================================
+   ABOUT PAGE STYLES - VITICARE
+   ============================================ */
+
+/* Page Hero */
+.page-hero {
+    position: relative;
+    height: 60vh;
+    min-height: 400px;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+@media (min-width: 768px) {
+    .page-hero {
+        height: 70vh;
+    }
+}
+
+.page-hero-bg {
+    position: absolute;
+    inset: 0;
+    border-radius: 0 0 var(--radius-2xl) var(--radius-2xl);
+    overflow: hidden;
+}
+
+@media (min-width: 768px) {
+    .page-hero-bg {
+        border-radius: 0 0 var(--radius-3xl) var(--radius-3xl);
+    }
+}
+
+.page-hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.page-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, hsla(25, 25%, 15%, 0.8) 0%, transparent 100%);
+}
+
+.page-hero-content {
+    position: relative;
+    z-index: 1;
+    padding-bottom: var(--space-10);
+    padding-top: var(--space-24);
+}
+
+@media (min-width: 768px) {
+    .page-hero-content {
+        padding-bottom: var(--space-16);
+        padding-top: var(--space-32);
+    }
+}
+
+.page-hero-title {
+    font-size: clamp(var(--text-2xl), 5vw, var(--text-6xl));
+    color: var(--background);
+    margin-bottom: var(--space-3);
+    max-width: 600px;
+}
+
+@media (min-width: 768px) {
+    .page-hero-title {
+        margin-bottom: var(--space-4);
+    }
+}
+
+.page-hero-subtitle {
+    font-size: var(--text-base);
+    color: hsla(30, 30%, 98%, 0.8);
+    max-width: 500px;
+}
+
+@media (min-width: 768px) {
+    .page-hero-subtitle {
+        font-size: var(--text-xl);
+    }
+}
+
+/* Definition Section */
+.definition-section {
+    background: var(--background);
+}
+
+.definition-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.definition-text {
+    font-family: var(--font-serif);
+    font-size: clamp(var(--text-xl), 3vw, var(--text-3xl));
+    color: var(--foreground);
+    line-height: var(--leading-relaxed);
+}
+
+/* What It's NOT Section */
+.not-section {
+    background: var(--card);
+}
+
+.not-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-6);
+    max-width: 900px;
+    margin: var(--space-12) auto 0;
+}
+
+.not-card {
+    background: var(--background);
+    border-radius: var(--radius-3xl);
+    padding: var(--space-8);
+    text-align: center;
+    box-shadow: var(--shadow-soft);
+    transition: all var(--transition-base);
+}
+
+.not-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-medium);
+}
+
+.not-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--space-4);
+}
+
+.not-icon-green {
+    background: var(--success-light);
+    color: var(--success);
+}
+
+.not-icon-blue {
+    background: var(--info-light);
+    color: var(--info);
+}
+
+.not-icon-primary {
+    background: hsla(var(--primary-h), var(--primary-s), var(--primary-l), 0.1);
+    color: var(--primary);
+}
+
+.not-card h3 {
+    font-family: var(--font-serif);
+    font-size: var(--text-xl);
+    font-weight: 500;
+    color: var(--foreground);
+    margin-bottom: var(--space-2);
+}
+
+.not-card p {
+    font-size: var(--text-sm);
+    color: var(--muted-foreground);
+}
+
+/* Community Stats */
+.community-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+    margin-bottom: var(--space-8);
+}
+
+.community-stat {
+    text-align: center;
+    padding: var(--space-4);
+    background: var(--background);
+    border-radius: var(--radius-2xl);
+}
+
+.community-stat-number {
+    display: block;
+    font-family: var(--font-serif);
+    font-size: var(--text-3xl);
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.community-stat-label {
+    font-size: var(--text-xs);
+    color: var(--muted-foreground);
+}

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vitiligo awareness events, World Vitiligo Day, support group meetups, and community gatherings worldwide.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages/events.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <title>Events & Calendar - VitiCare</title>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <img src="assets/images/vitiligo.png" alt="VitiCare Logo" class="loader-logo-img"><div class="loader-text">VitiCare</div>
+            <div class="loader-bar"><span></span></div>
+        </div>
+    </div>
+
+    <header id="navbar" class="navbar">
+        <div class="container">
+            <nav class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/vitiligo.png" alt="VitiCare" class="logo-img"><span class="logo-text">VitiCare</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about-vitiligo.html" class="nav-link">What is Vitiligo</a></li>
+                    <li><a href="types-causes.html" class="nav-link">Types & Causes</a></li>
+                    <li><a href="myths-facts.html" class="nav-link">Myths vs Facts</a></li>
+                    <li><a href="stories.html" class="nav-link">Stories</a></li>
+                    <li><a href="resources.html" class="nav-link">Resources</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                        <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    </button>
+                    <a href="resources.html" class="btn btn-hero btn-sm">Get Support</a>
+                    <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle mobile menu"><span></span><span></span><span></span></button>
+                </div>
+            </nav>
+        </div>
+        <div class="mobile-menu" id="mobile-menu">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about-vitiligo.html">What is Vitiligo</a></li>
+                <li><a href="types-causes.html">Types & Causes</a></li>
+                <li><a href="myths-facts.html">Myths vs Facts</a></li>
+                <li><a href="stories.html">Stories</a></li>
+                <li><a href="resources.html">Resources</a></li>
+            </ul>
+            <a href="resources.html" class="btn btn-hero btn-full">Get Support</a>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero page-hero-short">
+            <div class="page-hero-bg">
+                <div class="page-hero-gradient"></div>
+            </div>
+            <div class="container page-hero-content">
+                <h1 class="page-hero-title animate-fade-up">Events & Calendar</h1>
+                <p class="page-hero-subtitle animate-fade-up-delay">Connect with the global vitiligo community</p>
+            </div>
+        </section>
+
+        <!-- World Vitiligo Day Feature -->
+        <section class="section wvd-section">
+            <div class="container">
+                <div class="wvd-card reveal">
+                    <div class="wvd-badge">Annual Event</div>
+                    <div class="wvd-content">
+                        <div class="wvd-date">
+                            <span class="wvd-day">25</span>
+                            <span class="wvd-month">June</span>
+                        </div>
+                        <div class="wvd-info">
+                            <h2>World Vitiligo Day</h2>
+                            <p>Join millions worldwide in raising awareness about vitiligo. Share your story, educate others, and celebrate diversity.</p>
+                            <div class="wvd-hashtags">
+                                <span>#WorldVitiligoDay</span>
+                                <span>#VitiligoAwareness</span>
+                                <span>#June25</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="wvd-countdown" id="wvd-countdown">
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="countdown-days">--</span>
+                            <span class="countdown-label">Days</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="countdown-hours">--</span>
+                            <span class="countdown-label">Hours</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="countdown-minutes">--</span>
+                            <span class="countdown-label">Minutes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upcoming Events -->
+        <section class="section events-section">
+            <div class="container">
+                <h2 class="section-title reveal">Upcoming Events</h2>
+                
+                <div class="events-grid stagger-children">
+                    <div class="event-card reveal">
+                        <div class="event-date">
+                            <span class="event-day">15</span>
+                            <span class="event-month">Feb</span>
+                        </div>
+                        <div class="event-info">
+                            <span class="event-type">Virtual</span>
+                            <h3>Online Support Group Meeting</h3>
+                            <p>Monthly virtual meetup for people with vitiligo and their families. Share experiences and connect.</p>
+                            <div class="event-meta">
+                                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 7:00 PM EST</span>
+                                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg> Zoom</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="event-card reveal">
+                        <div class="event-date">
+                            <span class="event-day">22</span>
+                            <span class="event-month">Mar</span>
+                        </div>
+                        <div class="event-info">
+                            <span class="event-type">Webinar</span>
+                            <h3>Understanding Vitiligo Treatments</h3>
+                            <p>Expert dermatologists discuss current treatment options, research updates, and what to expect.</p>
+                            <div class="event-meta">
+                                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 2:00 PM EST</span>
+                                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg> Online</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="event-card reveal">
+                        <div class="event-date">
+                            <span class="event-day">10</span>
+                            <span class="event-month">Apr</span>
+                        </div>
+                        <div class="event-info">
+                            <span class="event-type">In-Person</span>
+                            <h3>Vitiligo Awareness Walk</h3>
+                            <p>Join us for a community walk to raise awareness and celebrate diversity. All are welcome!</p>
+                            <div class="event-meta">
+                                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 9:00 AM</span>
+                                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg> Central Park, NYC</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="event-card reveal">
+                        <div class="event-date">
+                            <span class="event-day">05</span>
+                            <span class="event-month">May</span>
+                        </div>
+                        <div class="event-info">
+                            <span class="event-type">Workshop</span>
+                            <h3>Self-Confidence Workshop</h3>
+                            <p>Interactive workshop focused on building self-esteem and embracing your unique beauty.</p>
+                            <div class="event-meta">
+                                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 11:00 AM EST</span>
+                                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg> Virtual</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Annual Awareness Days -->
+        <section class="section awareness-section">
+            <div class="container">
+                <h2 class="section-title text-center reveal">Annual Awareness Days</h2>
+                <div class="awareness-grid stagger-children">
+                    <div class="awareness-card reveal">
+                        <div class="awareness-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        </div>
+                        <h3>World Vitiligo Day</h3>
+                        <p class="awareness-date">June 25</p>
+                        <p>Global awareness day dedicated to vitiligo education and support.</p>
+                    </div>
+                    <div class="awareness-card reveal">
+                        <div class="awareness-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                        </div>
+                        <h3>Rare Disease Day</h3>
+                        <p class="awareness-date">Last day of February</p>
+                        <p>Raising awareness for rare diseases including autoimmune conditions.</p>
+                    </div>
+                    <div class="awareness-card reveal">
+                        <div class="awareness-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line></svg>
+                        </div>
+                        <h3>Skin Health Awareness Month</h3>
+                        <p class="awareness-date">November</p>
+                        <p>Month dedicated to skin health education and dermatology awareness.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Host Event CTA -->
+        <section class="section host-section">
+            <div class="container">
+                <div class="host-card reveal">
+                    <div class="host-content">
+                        <h2>Want to Host an Event?</h2>
+                        <p>Organize a local support group, awareness event, or educational workshop in your community.</p>
+                        <a href="contact.html" class="btn btn-hero">
+                            Contact Us
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                    </div>
+                    <div class="host-icon">
+                        <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="assets/images/vitiligo.png" alt="VitiCare" class="logo-img"><span class="logo-text">VitiCare</span>
+                    </a>
+                    <p class="footer-description">Celebrating human diversity and removing stigma around vitiligo.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Learn</h4>
+                        <ul>
+                            <li><a href="about-vitiligo.html">What is Vitiligo</a></li>
+                            <li><a href="types-causes.html">Types & Causes</a></li>
+                            <li><a href="glossary.html">Medical Glossary</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Community</h4>
+                        <ul>
+                            <li><a href="stories.html">Global Stories</a></li>
+                            <li><a href="events.html">Events</a></li>
+                            <li><a href="resources.html">Resources</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>About</h4>
+                        <ul>
+                            <li><a href="about.html">Our Mission</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 VitiCare. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/components/navbar.js"></script>
+    <script src="js/components/loader.js"></script>
+    <script src="js/components/theme.js"></script>
+    <script src="js/components/animations.js"></script>
+    <script src="js/components/toast.js"></script>
+    <script src="js/components/search.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/components/accessibility.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/pages/events.js"></script>
+</body>
+</html>

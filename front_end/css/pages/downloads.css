@@ -1,0 +1,145 @@
+/* ============================================
+   DOWNLOADS PAGE STYLES
+   ============================================ */
+
+.page-hero-gradient {
+    position: absolute;
+    inset: 0;
+    background: var(--gradient-warm);
+    opacity: 0.9;
+}
+
+.downloads-section {
+    background: var(--background);
+}
+
+.downloads-intro {
+    max-width: 700px;
+    margin: 0 auto var(--space-10);
+    text-align: center;
+}
+
+.downloads-intro p {
+    font-size: var(--text-base);
+    color: var(--muted-foreground);
+    line-height: var(--leading-relaxed);
+}
+
+.downloads-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: var(--space-6);
+}
+
+.download-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--card);
+    border-radius: var(--radius-2xl);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-soft);
+    transition: all var(--transition-base);
+}
+
+.download-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-medium);
+}
+
+.download-preview {
+    width: 80px;
+    height: 80px;
+    background: hsla(var(--primary-h), var(--primary-s), var(--primary-l), 0.1);
+    color: var(--primary);
+    border-radius: var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--space-4);
+}
+
+.download-preview-blue {
+    background: hsl(199, 89%, 92%);
+    color: hsl(199, 89%, 48%);
+}
+
+.download-preview-yellow {
+    background: hsl(45, 90%, 90%);
+    color: hsl(45, 90%, 40%);
+}
+
+.download-preview-pink {
+    background: hsl(340, 80%, 92%);
+    color: hsl(340, 80%, 50%);
+}
+
+.download-preview-green {
+    background: hsl(142, 76%, 90%);
+    color: hsl(142, 76%, 36%);
+}
+
+.download-preview-purple {
+    background: hsl(270, 60%, 92%);
+    color: hsl(270, 60%, 50%);
+}
+
+.download-info {
+    flex: 1;
+    margin-bottom: var(--space-4);
+}
+
+.download-info h3 {
+    font-family: var(--font-serif);
+    font-size: var(--text-lg);
+    font-weight: 500;
+    color: var(--foreground);
+    margin-bottom: var(--space-2);
+}
+
+.download-info p {
+    font-size: var(--text-sm);
+    color: var(--muted-foreground);
+    line-height: var(--leading-relaxed);
+    margin-bottom: var(--space-3);
+}
+
+.download-meta {
+    display: flex;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+}
+
+.download-meta span {
+    font-size: var(--text-xs);
+    color: var(--muted-foreground);
+}
+
+.download-btn {
+    width: 100%;
+}
+
+.downloads-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-3);
+    margin-top: var(--space-10);
+    padding: var(--space-4);
+    background: var(--muted);
+    border-radius: var(--radius-xl);
+}
+
+.downloads-note svg {
+    color: var(--muted-foreground);
+    flex-shrink: 0;
+}
+
+.downloads-note p {
+    font-size: var(--text-sm);
+    color: var(--muted-foreground);
+}
+
+.downloads-note a {
+    color: var(--primary);
+    text-decoration: underline;
+}

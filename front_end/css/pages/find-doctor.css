@@ -1,0 +1,148 @@
+/* ============================================
+   FIND A DOCTOR PAGE - VITICARE
+   ============================================ */
+
+.finder-section {
+    padding: var(--space-16) 0;
+}
+
+.finder-intro {
+    max-width: 700px;
+    margin: 0 auto var(--space-12);
+    text-align: center;
+}
+
+.finder-intro p {
+    font-size: var(--text-lg);
+    color: var(--muted-foreground);
+}
+
+.finder-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-6);
+    margin-bottom: var(--space-16);
+}
+
+.finder-card {
+    background: var(--card);
+    border-radius: var(--radius-2xl);
+    padding: var(--space-8);
+    text-align: center;
+    box-shadow: var(--shadow-soft);
+    transition: all var(--transition-base);
+}
+
+.finder-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-medium);
+}
+
+.finder-icon {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: hsla(var(--primary-h), var(--primary-s), var(--primary-l), 0.1);
+    border-radius: var(--radius-full);
+    margin: 0 auto var(--space-4);
+    color: var(--primary);
+}
+
+.finder-card h3 {
+    font-family: var(--font-serif);
+    font-size: var(--text-xl);
+    margin-bottom: var(--space-3);
+}
+
+.finder-card p {
+    color: var(--muted-foreground);
+    font-size: var(--text-sm);
+    margin-bottom: var(--space-5);
+    min-height: 60px;
+}
+
+/* Tips Section */
+.tips-section {
+    margin-bottom: var(--space-12);
+}
+
+.tips-section h2 {
+    font-family: var(--font-serif);
+    font-size: var(--text-3xl);
+    text-align: center;
+    margin-bottom: var(--space-8);
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: var(--space-5);
+}
+
+.tip-card {
+    background: var(--muted);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    position: relative;
+}
+
+.tip-number {
+    position: absolute;
+    top: var(--space-4);
+    right: var(--space-4);
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary);
+    color: var(--primary-foreground);
+    border-radius: var(--radius-full);
+    font-size: var(--text-sm);
+    font-weight: 600;
+}
+
+.tip-card h4 {
+    font-size: var(--text-base);
+    margin-bottom: var(--space-2);
+    padding-right: var(--space-10);
+}
+
+.tip-card p {
+    font-size: var(--text-sm);
+    color: var(--muted-foreground);
+    margin: 0;
+}
+
+/* Disclaimer */
+.disclaimer-box {
+    display: flex;
+    gap: var(--space-4);
+    padding: var(--space-5);
+    background: var(--warning-light);
+    border-radius: var(--radius-xl);
+    border-left: 4px solid var(--warning);
+}
+
+.disclaimer-box svg {
+    color: var(--warning);
+    flex-shrink: 0;
+}
+
+.disclaimer-box p {
+    font-size: var(--text-sm);
+    color: var(--foreground);
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .finder-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+}
